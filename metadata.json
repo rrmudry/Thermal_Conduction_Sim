@@ -1,0 +1,5 @@
+{
+  "name": "Thermal Conduction Sim",
+  "description": "A 2D particle physics simulation demonstrating heat transfer via conduction and phase change.",
+  "requestFramePermissions": []
+}
